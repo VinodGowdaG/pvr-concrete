@@ -94,11 +94,11 @@ export default function Home() {
             </div>
 
             <h1 className="text-5xl font-black leading-[0.95] tracking-tight text-white sm:text-6xl md:text-7xl lg:text-[88px]">
-              Building Strength.
-              <span className="block text-[#C9252D]">
-                Delivering Confidence.
-              </span>
-            </h1>
+  Ready Mix Concrete
+  <span className="block text-[#C9252D]">
+    Supplier in Bengaluru.
+  </span>
+</h1>
 
             <p className="mt-8 max-w-2xl text-lg leading-8 text-white/75 md:text-xl">
               Reliable ready-mix concrete solutions for construction projects
@@ -175,8 +175,8 @@ export default function Home() {
             </p>
 
             <h2 className="mt-5 text-4xl font-black leading-tight tracking-tight md:text-5xl">
-              Strong foundations begin with the right concrete.
-            </h2>
+  Reliable Ready Mix Concrete Solutions for Every Project.
+</h2>
 
             <p className="mt-7 leading-8 text-gray-600">
               PVR Concrete is a ready-mix concrete dealer serving construction
@@ -236,8 +236,8 @@ export default function Home() {
             </p>
 
             <h2 className="mt-5 text-4xl font-black tracking-tight md:text-5xl">
-              Experience meets quality control.
-            </h2>
+  Why Choose PVR Concrete for RMC in Bengaluru?
+</h2>
 
             <p className="mt-6 leading-8 text-gray-600">
               From production to testing and supply, every part of the process
@@ -308,9 +308,9 @@ export default function Home() {
             </p>
 
             <h2 className="mt-5 text-5xl font-black tracking-tight md:text-6xl">
-              Ready Mix
-              <span className="block text-white/50">Concrete.</span>
-            </h2>
+  Ready Mix Concrete
+  <span className="block text-white/50">for Every Project.</span>
+</h2>
 
             <p className="mt-7 max-w-xl leading-8 text-white/65">
               PVR Concrete provides ready-mix concrete solutions for a broad
@@ -358,8 +358,8 @@ export default function Home() {
             </p>
 
             <h2 className="mt-5 text-4xl font-black tracking-tight md:text-5xl">
-              Quality checked from mix to placement.
-            </h2>
+  Quality Testing and Control for Ready Mix Concrete.
+</h2>
 
             <p className="mt-6 leading-8 text-gray-600">
               PVR Concrete&apos;s quality process incorporates recognized Indian
@@ -448,11 +448,11 @@ export default function Home() {
               </p>
 
               <h2 className="mt-5 text-4xl font-black md:text-6xl">
-                From the plant
-                <span className="block text-white/60">
-                  to the foundation.
-                </span>
-              </h2>
+  Reliable Concrete Supply
+  <span className="block text-white/60">
+    From Plant to Project.
+  </span>
+</h2>
 
               <p className="mt-6 max-w-2xl text-lg leading-8 text-white/70">
                 Ready-mix concrete solutions designed to support projects
@@ -481,8 +481,8 @@ export default function Home() {
             </p>
 
             <h2 className="mt-3 text-3xl font-black md:text-5xl">
-              Need reliable ready-mix concrete?
-            </h2>
+  Looking for a Reliable RMC Supplier in Bengaluru?
+</h2>
 
             <p className="mt-3 max-w-xl text-white/75">
               Talk to PVR Concrete about your construction requirements.
